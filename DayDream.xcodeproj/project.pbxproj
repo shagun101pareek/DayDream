@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E1C1DF2D3981433BB7EEBF13 /* DayDreamApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C1DF2D3981433BB7EEBF13 /* DayDreamApp.swift */; };
+		10B9093865D94B7D85B8167E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B9093865D94B7D85B8167E /* AppEnvironment.swift */; };
+		D49FE8D494A940DA98CE0FCE /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49FE8D494A940DA98CE0FCE /* AppRouter.swift */; };
+		78778596B77342DE947A57F5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88778596B77342DE947A57F5 /* RootView.swift */; };
+		8C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */; };
+		A50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */; };
+		AED4EBF3E12E4AB388CAB917 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED4EBF3E12E4AB388CAB917 /* SettingsView.swift */; };
+		01703B61E4434BD1862560DA /* SoftCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11703B61E4434BD1862560DA /* SoftCard.swift */; };
+		BCD69F1A0D7D41199294C177 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */; };
+		F669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift */; };
+		7913535094234405BACBDDAB /* BubblyBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8913535094234405BACBDDAB /* BubblyBackground.swift */; };
+		89AC338FF8FF49BDBB8C51FB /* DayDreamTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99AC338FF8FF49BDBB8C51FB /* DayDreamTheme.swift */; };
+		07FBEE261A04487185C2078B /* Color+DayDream.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FBEE261A04487185C2078B /* Color+DayDream.swift */; };
+		670D164A1F2F49D2A65D88E2 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 770D164A1F2F49D2A65D88E2 /* Typography.swift */; };
+		604BB90988AA4506B3EBB109 /* DrawingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704BB90988AA4506B3EBB109 /* DrawingEngine.swift */; };
+		5F19CBDB41B8412F923C9412 /* DocumentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F19CBDB41B8412F923C9412 /* DocumentModels.swift */; };
+		62FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */; };
+		77C7484A804045E98FE2B559 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C7484A804045E98FE2B559 /* SyncService.swift */; };
+		32ACF25A1FDC49B09190D7D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		6015A5DA6A5F4E55A5FC8B21 /* DayDream.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DayDream.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1C1DF2D3981433BB7EEBF13 /* DayDreamApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDreamApp.swift; sourceTree = "<group>"; };
+		B0B9093865D94B7D85B8167E /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		C49FE8D494A940DA98CE0FCE /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		88778596B77342DE947A57F5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookLibraryView.swift; sourceTree = "<group>"; };
+		B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorPlaceholderView.swift; sourceTree = "<group>"; };
+		BED4EBF3E12E4AB388CAB917 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		11703B61E4434BD1862560DA /* SoftCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoftCard.swift; sourceTree = "<group>"; };
+		CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
+		0669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		8913535094234405BACBDDAB /* BubblyBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BubblyBackground.swift; sourceTree = "<group>"; };
+		99AC338FF8FF49BDBB8C51FB /* DayDreamTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDreamTheme.swift; sourceTree = "<group>"; };
+		17FBEE261A04487185C2078B /* Color+DayDream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+DayDream.swift"; sourceTree = "<group>"; };
+		770D164A1F2F49D2A65D88E2 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		704BB90988AA4506B3EBB109 /* DrawingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingEngine.swift; sourceTree = "<group>"; };
+		6F19CBDB41B8412F923C9412 /* DocumentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentModels.swift; sourceTree = "<group>"; };
+		72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		87C7484A804045E98FE2B559 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		419ACEDB77EC4A17963BD6FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F1MAINGROUP000000000001 = {
+			isa = PBXGroup;
+			children = (
+				F1ROOT000000000000000001 /* DayDream */,
+				F1PRODUCTS00000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F1PRODUCTS00000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6015A5DA6A5F4E55A5FC8B21 /* DayDream.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F1ROOT000000000000000001 /* DayDream */ = {
+			isa = PBXGroup;
+			children = (
+				F1APP0000000000000000001 /* App */,
+				F1PRES000000000000000001 /* Presentation */,
+				F1THEME00000000000000001 /* Theme */,
+				F1DRAW000000000000000001 /* Drawing */,
+				F1DOC0000000000000000001 /* Document */,
+				F1PERS000000000000000001 /* Persistence */,
+				F1SYNC000000000000000001 /* Sync */,
+				F1RES0000000000000000001 /* Resources */,
+			);
+			path = DayDream;
+			sourceTree = "<group>";
+		};
+		F1APP0000000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1C1DF2D3981433BB7EEBF13 /* DayDreamApp.swift */,
+				B0B9093865D94B7D85B8167E /* AppEnvironment.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F1PRES000000000000000001 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				F1NAV0000000000000000001 /* Navigation */,
+				F1LIB0000000000000000001 /* Library */,
+				F1ED00000000000000000001 /* Editor */,
+				F1SET0000000000000000001 /* Settings */,
+				F1COMP000000000000000001 /* Components */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		F1NAV0000000000000000001 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				C49FE8D494A940DA98CE0FCE /* AppRouter.swift */,
+				88778596B77342DE947A57F5 /* RootView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		F1LIB0000000000000000001 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		F1ED00000000000000000001 /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		F1SET0000000000000000001 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BED4EBF3E12E4AB388CAB917 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		F1COMP000000000000000001 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				11703B61E4434BD1862560DA /* SoftCard.swift */,
+				CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */,
+				0669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift */,
+				8913535094234405BACBDDAB /* BubblyBackground.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F1THEME00000000000000001 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				99AC338FF8FF49BDBB8C51FB /* DayDreamTheme.swift */,
+				17FBEE261A04487185C2078B /* Color+DayDream.swift */,
+				770D164A1F2F49D2A65D88E2 /* Typography.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		F1DRAW000000000000000001 /* Drawing */ = {
+			isa = PBXGroup;
+			children = (
+				704BB90988AA4506B3EBB109 /* DrawingEngine.swift */,
+			);
+			path = Drawing;
+			sourceTree = "<group>";
+		};
+		F1DOC0000000000000000001 /* Document */ = {
+			isa = PBXGroup;
+			children = (
+				6F19CBDB41B8412F923C9412 /* DocumentModels.swift */,
+			);
+			path = Document;
+			sourceTree = "<group>";
+		};
+		F1PERS000000000000000001 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		F1SYNC000000000000000001 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				87C7484A804045E98FE2B559 /* SyncService.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		F1RES0000000000000000001 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FC79D58314104DD88459A010 /* DayDream */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1CFGLISTTARGET000000001 /* Build configuration list for PBXNativeTarget "DayDream" */;
+			buildPhases = (
+				82003730AE9645C99F54D5F9 /* Sources */,
+				419ACEDB77EC4A17963BD6FB /* Frameworks */,
+				62951A1FFC2B4D25914FD5B6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DayDream;
+			productName = DayDream;
+			productReference = 6015A5DA6A5F4E55A5FC8B21 /* DayDream.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		94E60F04ECFA467399937E2F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FC79D58314104DD88459A010 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F1CFGLISTPROJECT0000001 /* Build configuration list for PBXProject "DayDream" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F1MAINGROUP000000000001;
+			productRefGroup = F1PRODUCTS00000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FC79D58314104DD88459A010 /* DayDream */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62951A1FFC2B4D25914FD5B6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				32ACF25A1FDC49B09190D7D9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		82003730AE9645C99F54D5F9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1C1DF2D3981433BB7EEBF13 /* DayDreamApp.swift in Sources */,
+				10B9093865D94B7D85B8167E /* AppEnvironment.swift in Sources */,
+				D49FE8D494A940DA98CE0FCE /* AppRouter.swift in Sources */,
+				78778596B77342DE947A57F5 /* RootView.swift in Sources */,
+				8C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift in Sources */,
+				A50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift in Sources */,
+				AED4EBF3E12E4AB388CAB917 /* SettingsView.swift in Sources */,
+				01703B61E4434BD1862560DA /* SoftCard.swift in Sources */,
+				BCD69F1A0D7D41199294C177 /* PrimaryButton.swift in Sources */,
+				F669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift in Sources */,
+				7913535094234405BACBDDAB /* BubblyBackground.swift in Sources */,
+				89AC338FF8FF49BDBB8C51FB /* DayDreamTheme.swift in Sources */,
+				07FBEE261A04487185C2078B /* Color+DayDream.swift in Sources */,
+				670D164A1F2F49D2A65D88E2 /* Typography.swift in Sources */,
+				604BB90988AA4506B3EBB109 /* DrawingEngine.swift in Sources */,
+				5F19CBDB41B8412F923C9412 /* DocumentModels.swift in Sources */,
+				62FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift in Sources */,
+				77C7484A804045E98FE2B559 /* SyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F1CFGPROJECTDEBUG0000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		F1CFGPROJECTRELEASE00001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F1CFGTARGETDEBUG0000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DayDream;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1CFGTARGETRELEASE000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DayDream;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F1CFGLISTPROJECT0000001 /* Build configuration list for PBXProject "DayDream" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1CFGPROJECTDEBUG0000001 /* Debug */,
+				F1CFGPROJECTRELEASE00001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1CFGLISTTARGET000000001 /* Build configuration list for PBXNativeTarget "DayDream" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1CFGTARGETDEBUG0000001 /* Debug */,
+				F1CFGTARGETRELEASE000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 94E60F04ECFA467399937E2F /* Project object */;
+}

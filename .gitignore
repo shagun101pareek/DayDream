@@ -1,0 +1,48 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+Packages/
+Package.resolved
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+
+# CocoaPods / Carthage (unused, defensive)
+Pods/
+Carthage/Build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+AuthKey_*.p8
+Secrets.xcconfig
+Config/Secrets.swift
+
+# Backend (future)
+node_modules/
+dist/
+coverage/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
