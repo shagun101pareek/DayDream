@@ -41,7 +41,7 @@ Fourteen-day sequential roadmap. Only mark a day complete when the deliverable i
 
 - [x] `xcodebuild` Debug build for iOS Simulator succeeds (`generic/platform=iOS Simulator`)
 - [x] Git repository initialized on `main` with Day 1 commit
-- [ ] Manual launch on iPad simulator (Simulator.app may need to be opened locally if CLI Simulator host is unavailable)
+- [x] Installed and launched on iPad Pro 13-inch (M5) simulator (`com.daydream.notebook`)
 
 ### Unfinished / deferred
 
