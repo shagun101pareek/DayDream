@@ -39,12 +39,13 @@ Fourteen-day sequential roadmap. Only mark a day complete when the deliverable i
 
 ### Verification
 
-- [x] `xcodebuild` Debug build for iOS Simulator succeeds
-- [ ] Manual launch on iPad simulator (run in Xcode / Simulator after open)
+- [x] `xcodebuild` Debug build for iOS Simulator succeeds (`generic/platform=iOS Simulator`)
+- [x] Git repository initialized on `main` with Day 1 commit
+- [ ] Manual launch on iPad simulator (Simulator.app may need to be opened locally if CLI Simulator host is unavailable)
 
 ### Unfinished / deferred
 
-- GitHub remote: create when credentials/org are available (`gh repo create`)
+- GitHub remote: `gh` CLI not installed in this environment — install GitHub CLI and run `gh repo create` when ready
 - App icon artwork (asset slot present; artwork TBD)
 - macOS target (intentionally deferred — ADR-003)
 
