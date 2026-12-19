@@ -2,27 +2,6 @@
 
 A native Apple digital notebook for handwriting, organization, and collaboration — with a lavender, bubbly, cozy feel. Primary platform: **iPad + Apple Pencil**.
 
-## Status
-
-**Day 14 complete — MVP 1.0.0** ready for internal beta once you set a Developer Team and staging API.
-
-| Milestone | Focus | Status |
-|-----------|--------|--------|
-| Day 1 | Project foundation | Done |
-| Day 2 | Notebook library | Done |
-| Day 3 | Drawing engine foundation | Done |
-| Day 4 | Drawing tools | Done |
-| Day 5 | Document engine | Done |
-| Day 6 | Local persistence | Done |
-| Day 7 | PDF support | Done |
-| Day 8 | Backend foundation | Done |
-| Day 9 | Cloud sync foundation | Done |
-| Day 10 | Collaboration infrastructure | Done |
-| Day 11 | Real-time collaboration | Done |
-| Day 12 | Search & organization | Done |
-| Day 13 | UI polish & testing | Done |
-| Day 14 | Final integration & TestFlight | Done |
-
 ### Backend (local)
 
 ```bash
