@@ -12,7 +12,11 @@
 		D49FE8D494A940DA98CE0FCE /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49FE8D494A940DA98CE0FCE /* AppRouter.swift */; };
 		78778596B77342DE947A57F5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88778596B77342DE947A57F5 /* RootView.swift */; };
 		8C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */; };
-		A50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */; };
+		FCB20EA6756746EC9D3F2DB5 /* ZoomablePencilCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176C7393F09C44F6B00496CE /* ZoomablePencilCanvasView.swift */; };
+		9085F555F5C3410894C365AB /* PencilCanvasRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = B039703959284CADAC954165 /* PencilCanvasRepresentable.swift */; };
+		AB5B4A7627D349F59E7C38D5 /* NotebookEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E74C0379A297432AA46C842D /* NotebookEditorView.swift */; };
+		44289685B7DF4E19A8BC434B /* DrawingToolState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC1440C1EFF945E48758152A /* DrawingToolState.swift */; };
+		B1DC2CCC8AB0423D88DE9BC8 /* DrawingToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3399B0689D424C9EB33841C1 /* DrawingToolbar.swift */; };
 		AED4EBF3E12E4AB388CAB917 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BED4EBF3E12E4AB388CAB917 /* SettingsView.swift */; };
 		01703B61E4434BD1862560DA /* SoftCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11703B61E4434BD1862560DA /* SoftCard.swift */; };
 		BCD69F1A0D7D41199294C177 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */; };
@@ -23,9 +27,34 @@
 		670D164A1F2F49D2A65D88E2 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 770D164A1F2F49D2A65D88E2 /* Typography.swift */; };
 		604BB90988AA4506B3EBB109 /* DrawingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704BB90988AA4506B3EBB109 /* DrawingEngine.swift */; };
 		5F19CBDB41B8412F923C9412 /* DocumentModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F19CBDB41B8412F923C9412 /* DocumentModels.swift */; };
+		64D315CD66FC4732B5122F6D /* DocumentCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = E02DECD92D3A4CA8979F6654 /* DocumentCodec.swift */; };
+		40345B71090444A78F626EEF /* DocumentEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DADC29F13F9E4217A5D85CF8 /* DocumentEngine.swift */; };
+		D1A1306F2DE24F81B0CA6C92 /* PDFSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4644E370A25F4F2EA28F4F2C /* PDFSupport.swift */; };
+		178BF9D629F143709369B6BB /* PageStripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41805CE9B85245AD9209953C /* PageStripView.swift */; };
 		62FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */; };
+		715E7658E63D47838B15E19A /* SQLiteDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B526CA4F55084F5290E0F3B8 /* SQLiteDatabase.swift */; };
+		59C33D4772554DF6A834A64E /* DayDreamSchema.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B049E7EF114F249D678B39 /* DayDreamSchema.swift */; };
 		77C7484A804045E98FE2B559 /* SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87C7484A804045E98FE2B559 /* SyncService.swift */; };
+		99425026C4334C568244DF14 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EAC863649B430C8FE76540 /* APIClient.swift */; };
+		C0BD4D70C5754C508653F260 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E35DB069005141179E1C4B2A /* AuthStore.swift */; };
+		A1COLLABMODEL0000000001 /* CollaborationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1COLLABMODEL0000000001 /* CollaborationModels.swift */; };
+		A1COLLABSVC000000000001 /* CollaborationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1COLLABSVC000000000001 /* CollaborationService.swift */; };
+		A1PRESENCEBAR0000000001 /* CollaboratorPresenceBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1PRESENCEBAR0000000001 /* CollaboratorPresenceBar.swift */; };
+		A1THUMBCACHE00000000001 /* ThumbnailCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1THUMBCACHE00000000001 /* ThumbnailCache.swift */; };
 		32ACF25A1FDC49B09190D7D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */; };
+		C79B4E668A684E17AE6F1C3E /* NotebookLibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F98ECBF76324AF69A17169B /* NotebookLibraryStore.swift */; };
+		54CF60AA6DF649ADB1705ED8 /* NotebookCoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32819FEDCFB54F28B17F7E31 /* NotebookCoverView.swift */; };
+		D6CA70AAB9B743F284CB9151 /* NotebookCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39A891DB9DEA4B749AE44499 /* NotebookCardView.swift */; };
+		01C82A4340DD478E9D44D02A /* CreateNotebookSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F21A9E4D2A1434EA1C229F9 /* CreateNotebookSheet.swift */; };
+		1876C16969DF42EBB9684AA5 /* CreateFolderSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4446495EBA041BF9B6ADD14 /* CreateFolderSheet.swift */; };
+		A61CEB1B0CEF48028434599F /* RenameItemSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7013DED651974D43A13DA8D4 /* RenameItemSheet.swift */; };
+		B1SOFTPRESS00000000001 /* SoftPressButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1SOFTPRESS00000000001 /* SoftPressButtonStyle.swift */; };
+		B1SERVERENV00000000001 /* ServerEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1SERVERENV00000000001 /* ServerEnvironment.swift */; };
+		B1PRIVACYINFO000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1PRIVACYINFO000000001 /* PrivacyInfo.xcprivacy */; };
+		B1TESTCODEC0000000001 /* DocumentCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1TESTCODEC0000000001 /* DocumentCodecTests.swift */; };
+		B1TESTLIBORG000000001 /* LibraryOrganizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1TESTLIBORG000000001 /* LibraryOrganizationTests.swift */; };
+		B1TESTPERSIST00000001 /* PersistenceSmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1TESTPERSIST00000001 /* PersistenceSmokeTests.swift */; };
+		B1TESTSERVERENV0000001 /* ServerEnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1TESTSERVERENV0000001 /* ServerEnvironmentTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -35,7 +64,11 @@
 		C49FE8D494A940DA98CE0FCE /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
 		88778596B77342DE947A57F5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
 		9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookLibraryView.swift; sourceTree = "<group>"; };
-		B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorPlaceholderView.swift; sourceTree = "<group>"; };
+		176C7393F09C44F6B00496CE /* ZoomablePencilCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomablePencilCanvasView.swift; sourceTree = "<group>"; };
+		B039703959284CADAC954165 /* PencilCanvasRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvasRepresentable.swift; sourceTree = "<group>"; };
+		E74C0379A297432AA46C842D /* NotebookEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookEditorView.swift; sourceTree = "<group>"; };
+		EC1440C1EFF945E48758152A /* DrawingToolState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingToolState.swift; sourceTree = "<group>"; };
+		3399B0689D424C9EB33841C1 /* DrawingToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingToolbar.swift; sourceTree = "<group>"; };
 		BED4EBF3E12E4AB388CAB917 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		11703B61E4434BD1862560DA /* SoftCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoftCard.swift; sourceTree = "<group>"; };
 		CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButton.swift; sourceTree = "<group>"; };
@@ -46,13 +79,46 @@
 		770D164A1F2F49D2A65D88E2 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
 		704BB90988AA4506B3EBB109 /* DrawingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingEngine.swift; sourceTree = "<group>"; };
 		6F19CBDB41B8412F923C9412 /* DocumentModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentModels.swift; sourceTree = "<group>"; };
+		E02DECD92D3A4CA8979F6654 /* DocumentCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentCodec.swift; sourceTree = "<group>"; };
+		DADC29F13F9E4217A5D85CF8 /* DocumentEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentEngine.swift; sourceTree = "<group>"; };
+		4644E370A25F4F2EA28F4F2C /* PDFSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFSupport.swift; sourceTree = "<group>"; };
+		41805CE9B85245AD9209953C /* PageStripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageStripView.swift; sourceTree = "<group>"; };
 		72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		B526CA4F55084F5290E0F3B8 /* SQLiteDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SQLiteDatabase.swift; sourceTree = "<group>"; };
+		13B049E7EF114F249D678B39 /* DayDreamSchema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDreamSchema.swift; sourceTree = "<group>"; };
 		87C7484A804045E98FE2B559 /* SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncService.swift; sourceTree = "<group>"; };
+		46EAC863649B430C8FE76540 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		E35DB069005141179E1C4B2A /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		B1COLLABMODEL0000000001 /* CollaborationModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaborationModels.swift; sourceTree = "<group>"; };
+		B1COLLABSVC000000000001 /* CollaborationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaborationService.swift; sourceTree = "<group>"; };
+		B1PRESENCEBAR0000000001 /* CollaboratorPresenceBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollaboratorPresenceBar.swift; sourceTree = "<group>"; };
+		B1THUMBCACHE00000000001 /* ThumbnailCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailCache.swift; sourceTree = "<group>"; };
 		42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5F98ECBF76324AF69A17169B /* NotebookLibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookLibraryStore.swift; sourceTree = "<group>"; };
+		32819FEDCFB54F28B17F7E31 /* NotebookCoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookCoverView.swift; sourceTree = "<group>"; };
+		39A891DB9DEA4B749AE44499 /* NotebookCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookCardView.swift; sourceTree = "<group>"; };
+		2F21A9E4D2A1434EA1C229F9 /* CreateNotebookSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateNotebookSheet.swift; sourceTree = "<group>"; };
+		D4446495EBA041BF9B6ADD14 /* CreateFolderSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateFolderSheet.swift; sourceTree = "<group>"; };
+		7013DED651974D43A13DA8D4 /* RenameItemSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenameItemSheet.swift; sourceTree = "<group>"; };
+		A1SOFTPRESS00000000001 /* SoftPressButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoftPressButtonStyle.swift; sourceTree = "<group>"; };
+		A1SERVERENV00000000001 /* ServerEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerEnvironment.swift; sourceTree = "<group>"; };
+		A1PRIVACYINFO000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A1TESTPRODUCT000000001 /* DayDreamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DayDreamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1TESTCODEC0000000001 /* DocumentCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentCodecTests.swift; sourceTree = "<group>"; };
+		A1TESTLIBORG000000001 /* LibraryOrganizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryOrganizationTests.swift; sourceTree = "<group>"; };
+		A1TESTPERSIST00000001 /* PersistenceSmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceSmokeTests.swift; sourceTree = "<group>"; };
+		A1TESTSERVERENV0000001 /* ServerEnvironmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerEnvironmentTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		419ACEDB77EC4A17963BD6FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1TESTFRAMEWORKS000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -66,6 +132,7 @@
 			isa = PBXGroup;
 			children = (
 				F1ROOT000000000000000001 /* DayDream */,
+				F1TESTS000000000000001 /* DayDreamTests */,
 				F1PRODUCTS00000000000001 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -74,8 +141,20 @@
 			isa = PBXGroup;
 			children = (
 				6015A5DA6A5F4E55A5FC8B21 /* DayDream.app */,
+				A1TESTPRODUCT000000001 /* DayDreamTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F1TESTS000000000000001 /* DayDreamTests */ = {
+			isa = PBXGroup;
+			children = (
+				A1TESTCODEC0000000001 /* DocumentCodecTests.swift */,
+				A1TESTLIBORG000000001 /* LibraryOrganizationTests.swift */,
+				A1TESTPERSIST00000001 /* PersistenceSmokeTests.swift */,
+				A1TESTSERVERENV0000001 /* ServerEnvironmentTests.swift */,
+			);
+			path = DayDreamTests;
 			sourceTree = "<group>";
 		};
 		F1ROOT000000000000000001 /* DayDream */ = {
@@ -127,6 +206,12 @@
 			isa = PBXGroup;
 			children = (
 				9C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift */,
+				5F98ECBF76324AF69A17169B /* NotebookLibraryStore.swift */,
+				32819FEDCFB54F28B17F7E31 /* NotebookCoverView.swift */,
+				39A891DB9DEA4B749AE44499 /* NotebookCardView.swift */,
+				2F21A9E4D2A1434EA1C229F9 /* CreateNotebookSheet.swift */,
+				D4446495EBA041BF9B6ADD14 /* CreateFolderSheet.swift */,
+				7013DED651974D43A13DA8D4 /* RenameItemSheet.swift */,
 			);
 			path = Library;
 			sourceTree = "<group>";
@@ -134,7 +219,10 @@
 		F1ED00000000000000000001 /* Editor */ = {
 			isa = PBXGroup;
 			children = (
-				B50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift */,
+				E74C0379A297432AA46C842D /* NotebookEditorView.swift */,
+				3399B0689D424C9EB33841C1 /* DrawingToolbar.swift */,
+				41805CE9B85245AD9209953C /* PageStripView.swift */,
+				B1PRESENCEBAR0000000001 /* CollaboratorPresenceBar.swift */,
 			);
 			path = Editor;
 			sourceTree = "<group>";
@@ -151,6 +239,7 @@
 			isa = PBXGroup;
 			children = (
 				11703B61E4434BD1862560DA /* SoftCard.swift */,
+				A1SOFTPRESS00000000001 /* SoftPressButtonStyle.swift */,
 				CCD69F1A0D7D41199294C177 /* PrimaryButton.swift */,
 				0669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift */,
 				8913535094234405BACBDDAB /* BubblyBackground.swift */,
@@ -172,6 +261,9 @@
 			isa = PBXGroup;
 			children = (
 				704BB90988AA4506B3EBB109 /* DrawingEngine.swift */,
+				EC1440C1EFF945E48758152A /* DrawingToolState.swift */,
+				176C7393F09C44F6B00496CE /* ZoomablePencilCanvasView.swift */,
+				B039703959284CADAC954165 /* PencilCanvasRepresentable.swift */,
 			);
 			path = Drawing;
 			sourceTree = "<group>";
@@ -180,6 +272,10 @@
 			isa = PBXGroup;
 			children = (
 				6F19CBDB41B8412F923C9412 /* DocumentModels.swift */,
+				E02DECD92D3A4CA8979F6654 /* DocumentCodec.swift */,
+				DADC29F13F9E4217A5D85CF8 /* DocumentEngine.swift */,
+				4644E370A25F4F2EA28F4F2C /* PDFSupport.swift */,
+				B1THUMBCACHE00000000001 /* ThumbnailCache.swift */,
 			);
 			path = Document;
 			sourceTree = "<group>";
@@ -188,6 +284,8 @@
 			isa = PBXGroup;
 			children = (
 				72FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift */,
+				B526CA4F55084F5290E0F3B8 /* SQLiteDatabase.swift */,
+				13B049E7EF114F249D678B39 /* DayDreamSchema.swift */,
 			);
 			path = Persistence;
 			sourceTree = "<group>";
@@ -196,6 +294,11 @@
 			isa = PBXGroup;
 			children = (
 				87C7484A804045E98FE2B559 /* SyncService.swift */,
+				46EAC863649B430C8FE76540 /* APIClient.swift */,
+				A1SERVERENV00000000001 /* ServerEnvironment.swift */,
+				E35DB069005141179E1C4B2A /* AuthStore.swift */,
+				B1COLLABMODEL0000000001 /* CollaborationModels.swift */,
+				B1COLLABSVC000000000001 /* CollaborationService.swift */,
 			);
 			path = Sync;
 			sourceTree = "<group>";
@@ -204,11 +307,22 @@
 			isa = PBXGroup;
 			children = (
 				42ACF25A1FDC49B09190D7D9 /* Assets.xcassets */,
+				A1PRIVACYINFO000000001 /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
+
+/* Begin PBXContainerItemProxy section */
+		A1TESTPROXY0000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 94E60F04ECFA467399937E2F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC79D58314104DD88459A010;
+			remoteInfo = DayDream;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXNativeTarget section */
 		FC79D58314104DD88459A010 /* DayDream */ = {
@@ -228,7 +342,32 @@
 			productReference = 6015A5DA6A5F4E55A5FC8B21 /* DayDream.app */;
 			productType = "com.apple.product-type.application";
 		};
+		A1TESTTARGET0000000001 /* DayDreamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1CFGLISTTEST000000001 /* Build configuration list for PBXNativeTarget "DayDreamTests" */;
+			buildPhases = (
+				A1TESTSOURCES000000001 /* Sources */,
+				A1TESTFRAMEWORKS000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1TESTDEPENDENCY00001 /* PBXTargetDependency */,
+			);
+			name = DayDreamTests;
+			productName = DayDreamTests;
+			productReference = A1TESTPRODUCT000000001 /* DayDreamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
+
+/* Begin PBXTargetDependency section */
+		A1TESTDEPENDENCY00001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FC79D58314104DD88459A010 /* DayDream */;
+			targetProxy = A1TESTPROXY0000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXProject section */
 		94E60F04ECFA467399937E2F /* Project object */ = {
@@ -240,6 +379,10 @@
 				TargetAttributes = {
 					FC79D58314104DD88459A010 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					A1TESTTARGET0000000001 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = FC79D58314104DD88459A010;
 					};
 				};
 			};
@@ -257,6 +400,7 @@
 			projectRoot = "";
 			targets = (
 				FC79D58314104DD88459A010 /* DayDream */,
+				A1TESTTARGET0000000001 /* DayDreamTests */,
 			);
 		};
 /* End PBXProject section */
@@ -267,6 +411,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				32ACF25A1FDC49B09190D7D9 /* Assets.xcassets in Resources */,
+				B1PRIVACYINFO000000001 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -282,9 +427,18 @@
 				D49FE8D494A940DA98CE0FCE /* AppRouter.swift in Sources */,
 				78778596B77342DE947A57F5 /* RootView.swift in Sources */,
 				8C30A9F11F0F4FF0B61E5996 /* NotebookLibraryView.swift in Sources */,
-				A50899C9EAE94D3CB519BD32 /* EditorPlaceholderView.swift in Sources */,
+				C79B4E668A684E17AE6F1C3E /* NotebookLibraryStore.swift in Sources */,
+				54CF60AA6DF649ADB1705ED8 /* NotebookCoverView.swift in Sources */,
+				D6CA70AAB9B743F284CB9151 /* NotebookCardView.swift in Sources */,
+				01C82A4340DD478E9D44D02A /* CreateNotebookSheet.swift in Sources */,
+				1876C16969DF42EBB9684AA5 /* CreateFolderSheet.swift in Sources */,
+				A61CEB1B0CEF48028434599F /* RenameItemSheet.swift in Sources */,
+				AB5B4A7627D349F59E7C38D5 /* NotebookEditorView.swift in Sources */,
+				FCB20EA6756746EC9D3F2DB5 /* ZoomablePencilCanvasView.swift in Sources */,
+				9085F555F5C3410894C365AB /* PencilCanvasRepresentable.swift in Sources */,
 				AED4EBF3E12E4AB388CAB917 /* SettingsView.swift in Sources */,
 				01703B61E4434BD1862560DA /* SoftCard.swift in Sources */,
+				B1SOFTPRESS00000000001 /* SoftPressButtonStyle.swift in Sources */,
 				BCD69F1A0D7D41199294C177 /* PrimaryButton.swift in Sources */,
 				F669E2FAFF0B497A9C85FB4B /* EmptyStateView.swift in Sources */,
 				7913535094234405BACBDDAB /* BubblyBackground.swift in Sources */,
@@ -292,9 +446,35 @@
 				07FBEE261A04487185C2078B /* Color+DayDream.swift in Sources */,
 				670D164A1F2F49D2A65D88E2 /* Typography.swift in Sources */,
 				604BB90988AA4506B3EBB109 /* DrawingEngine.swift in Sources */,
+				44289685B7DF4E19A8BC434B /* DrawingToolState.swift in Sources */,
+				B1DC2CCC8AB0423D88DE9BC8 /* DrawingToolbar.swift in Sources */,
 				5F19CBDB41B8412F923C9412 /* DocumentModels.swift in Sources */,
+				64D315CD66FC4732B5122F6D /* DocumentCodec.swift in Sources */,
+				40345B71090444A78F626EEF /* DocumentEngine.swift in Sources */,
+				D1A1306F2DE24F81B0CA6C92 /* PDFSupport.swift in Sources */,
+				178BF9D629F143709369B6BB /* PageStripView.swift in Sources */,
 				62FEEE30A7C84A2E95BD9F4D /* PersistenceService.swift in Sources */,
+				715E7658E63D47838B15E19A /* SQLiteDatabase.swift in Sources */,
+				59C33D4772554DF6A834A64E /* DayDreamSchema.swift in Sources */,
 				77C7484A804045E98FE2B559 /* SyncService.swift in Sources */,
+				99425026C4334C568244DF14 /* APIClient.swift in Sources */,
+				B1SERVERENV00000000001 /* ServerEnvironment.swift in Sources */,
+				C0BD4D70C5754C508653F260 /* AuthStore.swift in Sources */,
+				A1COLLABMODEL0000000001 /* CollaborationModels.swift in Sources */,
+				A1COLLABSVC000000000001 /* CollaborationService.swift in Sources */,
+				A1PRESENCEBAR0000000001 /* CollaboratorPresenceBar.swift in Sources */,
+				A1THUMBCACHE00000000001 /* ThumbnailCache.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1TESTSOURCES000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1TESTCODEC0000000001 /* DocumentCodecTests.swift in Sources */,
+				B1TESTLIBORG000000001 /* LibraryOrganizationTests.swift in Sources */,
+				B1TESTPERSIST00000001 /* PersistenceSmokeTests.swift in Sources */,
+				B1TESTSERVERENV0000001 /* ServerEnvironmentTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -350,10 +530,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 14;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DayDream/Resources/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DayDream;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -366,7 +547,8 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				ENABLE_TESTABILITY = YES;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -385,10 +567,11 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 14;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DayDream/Resources/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = DayDream;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -401,7 +584,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -411,6 +594,48 @@
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F1CFGTESTDEBUG00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DayDream.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DayDream";
+			};
+			name = Debug;
+		};
+		F1CFGTESTRELEASE000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 14;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daydream.notebook.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DayDream.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DayDream";
 			};
 			name = Release;
 		};
@@ -431,6 +656,15 @@
 			buildConfigurations = (
 				F1CFGTARGETDEBUG0000001 /* Debug */,
 				F1CFGTARGETRELEASE000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1CFGLISTTEST000000001 /* Build configuration list for PBXNativeTarget "DayDreamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1CFGTESTDEBUG00000001 /* Debug */,
+				F1CFGTESTRELEASE000001 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

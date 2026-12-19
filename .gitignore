@@ -35,7 +35,11 @@ AuthKey_*.p8
 Secrets.xcconfig
 Config/Secrets.swift
 
-# Backend (future)
+# Backend
+backend/node_modules/
+backend/dist/
+backend/coverage/
+backend/storage/
 node_modules/
 dist/
 coverage/

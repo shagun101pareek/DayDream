@@ -14,7 +14,7 @@ struct RootView: View {
                         case .library:
                             NotebookLibraryView()
                         case .notebook(let id):
-                            EditorPlaceholderView(notebookID: id)
+                            NotebookEditorView(notebookID: id)
                         case .settings:
                             SettingsView()
                         }
@@ -34,6 +34,8 @@ struct RootView: View {
             .tag(RootTab.settings)
         }
         .tint(DayDreamTheme.Colors.accent)
+        .toolbarBackground(.visible, for: .tabBar)
+        .toolbarBackground(DayDreamTheme.Colors.bubble.opacity(0.92), for: .tabBar)
     }
 }
 

@@ -4,18 +4,37 @@ A native Apple digital notebook for handwriting, organization, and collaboration
 
 ## Status
 
-**Day 1 complete** — project foundation, modular architecture, navigation shell, reusable components, and documentation. The app launches on iPhone and iPad simulators.
+**Day 14 complete — MVP 1.0.0** ready for internal beta once you set a Developer Team and staging API.
 
 | Milestone | Focus | Status |
 |-----------|--------|--------|
 | Day 1 | Project foundation | Done |
-| Day 2 | Notebook library | Next |
-| Day 3–4 | Drawing engine & tools | Planned |
-| Day 5–6 | Document model & local persistence | Planned |
-| Day 7 | PDF annotation | Planned |
-| Day 8–9 | Backend & cloud sync foundation | Planned |
-| Day 10–11 | Collaboration | Planned |
-| Day 12–14 | Polish, testing, TestFlight prep | Planned |
+| Day 2 | Notebook library | Done |
+| Day 3 | Drawing engine foundation | Done |
+| Day 4 | Drawing tools | Done |
+| Day 5 | Document engine | Done |
+| Day 6 | Local persistence | Done |
+| Day 7 | PDF support | Done |
+| Day 8 | Backend foundation | Done |
+| Day 9 | Cloud sync foundation | Done |
+| Day 10 | Collaboration infrastructure | Done |
+| Day 11 | Real-time collaboration | Done |
+| Day 12 | Search & organization | Done |
+| Day 13 | UI polish & testing | Done |
+| Day 14 | Final integration & TestFlight | Done |
+
+### Backend (local)
+
+```bash
+cd backend
+docker compose up -d postgres
+cp .env.example .env   # if needed
+npm install
+npx prisma migrate deploy
+npm run start:dev
+```
+
+Then in the app: **Settings → Cloud** → Check / Register → edit a notebook → **Settings → Sync**.
 
 ## Requirements
 
@@ -48,12 +67,21 @@ DayDream/
 ├── App/                 # Entry point & dependency container
 ├── Presentation/        # SwiftUI screens, navigation, components
 ├── Theme/               # Lavender cozy design tokens
-├── Drawing/             # PencilKit engine (contract Day 1; impl Day 3+)
+├── Drawing/             # PencilKit engine
 ├── Document/            # Platform-independent document model
 ├── Persistence/         # Local save/load boundary
-├── Sync/                # Cloud sync boundary
+├── Sync/                # Cloud sync + collab clients
 └── Resources/           # Assets
+DayDreamTests/           # Codec, persistence, and model unit tests
 ```
+
+```bash
+xcodebuild -scheme DayDream -destination 'platform=iOS Simulator,name=iPad Pro 13-inch (M4)' test
+```
+
+## TestFlight
+
+See [TESTFLIGHT.md](TESTFLIGHT.md) and [RELEASE_NOTES.md](RELEASE_NOTES.md). Set `DEVELOPMENT_TEAM`, point Info.plist at a staging API, then Archive → App Store Connect.
 
 ## Documentation
 
@@ -62,6 +90,7 @@ DayDream/
 - [DECISIONS.md](DECISIONS.md) — architecture decision records
 - [DATABASE.md](DATABASE.md) — data stores (local + server)
 - [API.md](API.md) — backend API surface (Day 8+)
+- [TESTFLIGHT.md](TESTFLIGHT.md) — beta packaging checklist
 
 ## Design
 
