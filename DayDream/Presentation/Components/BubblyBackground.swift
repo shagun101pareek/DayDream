@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Soft lavender atmosphere with gentle floating bubbles.
 struct BubblyBackground: View {
@@ -47,6 +48,7 @@ struct BubblyBackground: View {
             .ignoresSafeArea()
         }
         .onAppear {
+            guard !UIAccessibility.isReduceMotionEnabled else { return }
             withAnimation(.easeInOut(duration: 5.5).repeatForever(autoreverses: true)) {
                 breathe = true
             }

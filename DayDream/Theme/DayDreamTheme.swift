@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Lavender, bubbly, cozy visual language for DayDream.
 enum DayDreamTheme {
@@ -44,5 +45,32 @@ enum DayDreamTheme {
     enum Motion {
         static let gentle = Animation.spring(response: 0.45, dampingFraction: 0.78)
         static let softFade = Animation.easeInOut(duration: 0.35)
+        static let snappy = Animation.spring(response: 0.32, dampingFraction: 0.82)
+        static let settle = Animation.spring(response: 0.55, dampingFraction: 0.86)
+
+        /// Prefer reduced motion when the user has enabled it system-wide.
+        static func preferred(_ animation: Animation) -> Animation? {
+            UIAccessibility.isReduceMotionEnabled ? nil : animation
+        }
+    }
+}
+
+enum DayDreamHaptics {
+    static func soft() {
+        #if os(iOS)
+        UIImpactFeedbackGenerator(style: .soft).impactOccurred(intensity: 0.7)
+        #endif
+    }
+
+    static func light() {
+        #if os(iOS)
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        #endif
+    }
+
+    static func success() {
+        #if os(iOS)
+        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        #endif
     }
 }
