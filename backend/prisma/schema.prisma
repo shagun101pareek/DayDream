@@ -1,0 +1,139 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String         @id @default(uuid()) @db.Uuid
+  email        String         @unique
+  passwordHash String         @map("password_hash")
+  displayName  String         @map("display_name")
+  createdAt    DateTime       @default(now()) @map("created_at")
+  updatedAt    DateTime       @updatedAt @map("updated_at")
+  workspaces   WorkspaceMember[]
+  refreshTokens RefreshToken[]
+  ownedNotebooks Notebook[]   @relation("NotebookOwner")
+
+  @@map("users")
+}
+
+model RefreshToken {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  tokenHash String   @map("token_hash")
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now()) @map("created_at")
+  revokedAt DateTime? @map("revoked_at")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("refresh_tokens")
+}
+
+model Workspace {
+  id        String            @id @default(uuid()) @db.Uuid
+  name      String
+  createdAt DateTime          @default(now()) @map("created_at")
+  updatedAt DateTime          @updatedAt @map("updated_at")
+  members   WorkspaceMember[]
+  notebooks Notebook[]
+
+  @@map("workspaces")
+}
+
+model WorkspaceMember {
+  id          String    @id @default(uuid()) @db.Uuid
+  workspaceId String    @map("workspace_id") @db.Uuid
+  userId      String    @map("user_id") @db.Uuid
+  role        MemberRole @default(OWNER)
+  createdAt   DateTime  @default(now()) @map("created_at")
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([workspaceId, userId])
+  @@map("workspace_members")
+}
+
+enum MemberRole {
+  OWNER
+  EDITOR
+  VIEWER
+}
+
+model Notebook {
+  id          String    @id @default(uuid()) @db.Uuid
+  workspaceId String    @map("workspace_id") @db.Uuid
+  ownerId     String    @map("owner_id") @db.Uuid
+  title       String
+  coverStyle  String    @default("lilac") @map("cover_style")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  workspace   Workspace @relation(fields: [workspaceId], references: [id], onDelete: Cascade)
+  owner       User      @relation("NotebookOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+  pages       Page[]
+  snapshot    DocumentSnapshot?
+  operations  DocumentOperation[]
+
+  @@index([workspaceId])
+  @@index([ownerId])
+  @@map("notebooks")
+}
+
+/// Cloud document blob metadata; bytes live in object storage under objectKey.
+model DocumentSnapshot {
+  id              String   @id @default(uuid()) @db.Uuid
+  notebookId      String   @unique @map("notebook_id") @db.Uuid
+  objectKey       String   @map("object_key")
+  contentRevision Int      @default(1) @map("content_revision")
+  byteSize        Int      @map("byte_size")
+  checksumSha256  String   @map("checksum_sha256")
+  contentType     String   @default("application/json") @map("content_type")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+  notebook        Notebook @relation(fields: [notebookId], references: [id], onDelete: Cascade)
+
+  @@map("document_snapshots")
+}
+
+model Page {
+  id          String   @id @default(uuid()) @db.Uuid
+  notebookId  String   @map("notebook_id") @db.Uuid
+  pageIndex   Int      @map("page_index")
+  width       Float    @default(834)
+  height      Float    @default(1112)
+  backgroundStyle String @default("blank") @map("background_style")
+  /// Opaque client document revision hint (not drawing bytes — those stay client/S3).
+  contentRevision Int  @default(0) @map("content_revision")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  notebook    Notebook @relation(fields: [notebookId], references: [id], onDelete: Cascade)
+
+  @@unique([notebookId, pageIndex])
+  @@index([notebookId])
+  @@map("pages")
+}
+
+/// Append-only collaboration op log (platform-independent payloads).
+model DocumentOperation {
+  id         String   @id @default(uuid()) @db.Uuid
+  notebookId String   @map("notebook_id") @db.Uuid
+  /// Client-generated idempotency key.
+  opId       String   @map("op_id")
+  actorId    String   @map("actor_id") @db.Uuid
+  /// Server-assigned monotonic sequence within the notebook room.
+  sequence   Int
+  kind       String
+  pageId     String?  @map("page_id")
+  payload    Json
+  createdAt  DateTime @default(now()) @map("created_at")
+  notebook   Notebook @relation(fields: [notebookId], references: [id], onDelete: Cascade)
+
+  @@unique([notebookId, opId])
+  @@unique([notebookId, sequence])
+  @@index([notebookId, sequence])
+  @@map("document_operations")
+}

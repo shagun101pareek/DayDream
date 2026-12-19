@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: daydream-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: daydream
+      POSTGRES_PASSWORD: daydream
+      POSTGRES_DB: daydream
+    ports:
+      - "5432:5432"
+    volumes:
+      - daydream_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U daydream -d daydream"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: daydream-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    profiles:
+      - full
+
+  # Optional S3-compatible store for later; Day 9 uses local ./storage by default.
+  minio:
+    image: minio/minio:latest
+    container_name: daydream-minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: daydream
+      MINIO_ROOT_PASSWORD: daydreamsecret
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - daydream_minio_data:/data
+    profiles:
+      - full
+
+volumes:
+  daydream_pg_data:
+  daydream_minio_data:
